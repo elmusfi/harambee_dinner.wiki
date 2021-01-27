@@ -4,3 +4,6 @@ This project is focused on archiving the work I did on the Harambee Dinner progr
 
 ## Update 1 - 1/26/21
 The project repo has been created and I have uploaded my old files from my DIGIT 110 class. Web space for the project is coming soon.
+
+## Update 2 - 1/27/21
+The project website is available at this address: https://newtfire.org/harambee/ and I am currently working on it now. 
