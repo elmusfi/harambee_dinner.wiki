@@ -7,3 +7,6 @@ The project repo has been created and I have uploaded my old files from my DIGIT
 
 ## Update 2 - 1/27/21
 The project website is available at this address: https://newtfire.org/harambee/ and I am currently working on it now. 
+
+## Update 3 - 2/5/2021
+Updated the XML so it fits TEI standards better, found the images of the programs uploaded to the repo.
